@@ -49,8 +49,8 @@ const port = process.env.PORT || 5000;
 
 const startServer = async () => {
   await connectDb();
-  app.listen(port, () => {
-    console.log(`FoodBridge API running on ${port}`);
+  app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Server running on port ${PORT}`);
   });
 };
 
